@@ -9,9 +9,9 @@
 | | |
 |---|---|
 | **Live prototype (Replit)** | [ball-hawk-film-breakdown.replit.app](https://ball-hawk-film-breakdown.replit.app/) |
-| **Demo video (Google Drive)** | See [Demo Video](#demo-video) |
+| **Demo video (Google Drive)** | [Watch the demo](https://drive.google.com/file/d/1-P2nhY-U5fCQa294o9fakjDA7wuUHssx/view?usp=drive_link) |
 | **Revision documentation:** improvements, peer feedback, tests, before-and-after, risk response | [revision.md](revision.md) |
-| **AI-use disclosure (draft)** | [ai-use-disclosure.md](ai-use-disclosure.md) |
+| **AI-use disclosure** | [ai-use-disclosure.md](ai-use-disclosure.md) |
 | **Prototype code** | [`artifacts/ballhawk/src/`](artifacts/ballhawk/src/) |
 | **Screenshots used as evidence** | [`docs/screenshots/`](docs/screenshots/) |
 
@@ -60,7 +60,7 @@ Based on peer review and re-testing (full details in [revision.md](revision.md))
 
 ## Demo Video
 
-**[Demo video — Google Drive link coming soon]**
+**[Watch the demo video on Google Drive](https://drive.google.com/file/d/1-P2nhY-U5fCQa294o9fakjDA7wuUHssx/view?usp=drive_link)**
 
 Viewing access is granted to Emelia Hughes and Samuel Huang. The same file is uploaded to Canvas.
 
@@ -68,4 +68,4 @@ Viewing access is granted to Emelia Hughes and Samuel Huang. The same file is up
 
 - No passwords, API keys or secrets are stored in this repository.
 - All sample results are fictional. No real game film is stored here, and uploaded clips never leave the browser.
-- AI use: Claude (Anthropic) and Replit Agent. See [ai-use-disclosure.md](ai-use-disclosure.md).
+- AI use: Claude and Replit Agent. See [ai-use-disclosure.md](ai-use-disclosure.md).
