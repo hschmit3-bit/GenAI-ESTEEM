@@ -10,6 +10,8 @@
 |---|---|
 | **Live prototype (Replit)** | [ball-hawk-film-breakdown.replit.app](https://ball-hawk-film-breakdown.replit.app/) |
 | **Demo video (Google Drive)** | [Watch the demo](https://drive.google.com/file/d/1-P2nhY-U5fCQa294o9fakjDA7wuUHssx/view?usp=drive_link) |
+| **Final PRD** | [prd-final.md](prd-final.md) |
+| **Implementation and ethics write-up** | [implementation-ethics.md](implementation-ethics.md) |
 | **Revision documentation:** improvements, peer feedback, tests, before-and-after, risk response | [revision.md](revision.md) |
 | **AI-use disclosure** | [ai-use-disclosure.md](ai-use-disclosure.md) |
 | **Prototype code** | [`artifacts/ballhawk/src/`](artifacts/ballhawk/src/) |

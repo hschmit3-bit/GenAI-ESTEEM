@@ -45,3 +45,12 @@ Claude suggested a **✓ button on each yellow cell** so a coach could confirm o
 | **Inputs** | A game or practice clip, plus offense/defense and camera angle |
 | **Outputs** | One row per play, with fields under 70% confidence or left blank flagged for the coach to review |
 | **Current status** | **Simulated (Wizard of Oz).** Results come from `artifacts/ballhawk/src/sampleData.json`, not a model. The review flow, export check and CSV export are real, working code. **Planned:** a vision model on one frame per play, starting with Formation. |
+
+## Final submission update (December 3, 2026)
+
+| Tool | Used for | What I did |
+|---|---|---|
+| **Claude** | Designed my one-slide image for the class deck and drafted a one-minute pitch script from my existing repo docs | Directed every revision to the slide (less text, flow chart, football icon, wording) |
+| **Claude** | Drafted `prd-final.md` from my problem framing, README and revision.md, and checked details against the code | Reviewed it and approved it before it was pushed |
+| **Claude** | Gave me a one-bullet-per-section outline for the implementation and ethics write-up | Wrote `implementation-ethics.md` myself |
+| **Claude** | Added the two new documents, the README links and this update to the repository | Approved the push |
